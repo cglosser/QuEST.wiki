@@ -1,5 +1,11 @@
 ## `AIM::spacetime`
 
+* Barring future design revisions, the spacetime namespace contains typedefs for "spacetime vectors": arrays indexed
+by `[t][x][y][z]`.
+   * `vector` is for circulant propagation "vectors" (matrices collapsed to a diagonal representation, thus stored as vectors)
+   * `vector3d` is for electromagnetic quantities having spatial dimensions (indexed by `[t][grid_x][grid_y][grid_z][component]`)
+
+
 ## Fourier Transforms
 
 * `spatial_fft_plans()` builds forward- and backward-FFTW plans for **electromagnetic vector quantities** (currents after projection onto the grid, fields after propagation). These can be though of as three "parallel" FFTs of [rank three](http://www.fftw.org/fftw2_doc/fftw_2.html#SEC4); one transform (of rank equivalent to the spatial dimension of the grid) for each spatial dimension of the vector.
