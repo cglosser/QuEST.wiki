@@ -1,3 +1,5 @@
+## `AIM::spacetime`
+
 ## Fourier Transforms
 
 * `spatial_fft_plans()` builds forward- and backward-FFTW plans for **electromagnetic vector quantities** (currents after projection onto the grid, fields after propagation). These can be though of as three "parallel" FFTs of [rank three](http://www.fftw.org/fftw2_doc/fftw_2.html#SEC4); one transform (of rank equivalent to the spatial dimension of the grid) for each spatial dimension of the vector.
