@@ -4,7 +4,7 @@
 by `[t][x][y][z]`.
    * `vector` is for circulant propagation "vectors" (matrices collapsed to a diagonal representation, thus stored as vectors)
    * `vector3d` is for electromagnetic quantities having spatial dimensions (indexed by `[t][grid_x][grid_y][grid_z][component]`)
-
+The circulant mirror code (`fill_circulant_mirror`) will *only* work on scalars/`AIM::spacetime::vector`s as these are the only things that need special circulant processing (because they're really matrices). In the prescription for quickly evaluating A.x -> b where A is Toeplitz, A acquires a circulant extension (being a matrix) whereas x is extended with zeroes (thus no mirror is required).
 
 ## Fourier Transforms
 
