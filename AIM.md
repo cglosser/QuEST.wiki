@@ -15,3 +15,7 @@ The circulant mirror code (`fill_circulant_mirror`) will *only* work on scalars/
 ## Expansions
 
 * Producing the least-squares expansions uses the `q_vector` method in both the matrix and rhs determination because we've elected to represent the quantum dots with delta-functions. If, in the future, they become objects with a spatial extent, then the w-matrix will become different and the rhs will require an integral (numeric or analytic).
+
+## Grid
+
+* The zeroth box should map to (0,0,...,0) as an *invariant*. This allows for noninteger grid shifts (w.r.t. the spatial cartesian coordinates) without weird indexing at the boundaries.
