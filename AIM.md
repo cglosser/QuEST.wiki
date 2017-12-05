@@ -19,4 +19,4 @@ The circulant mirror code (`fill_circulant_mirror`) will *only* work on scalars/
 ## Grid
 
 * *grid/array coordinate*: tuple of integers defining a location in the grid. Starts from (0,0,...,0) at the "bottom left" (extended to n-dimensions). The linear index 0 should map to the **0** array coordinate with row-major ordering (z moves fastest)
-* *coordinate* Real, positional, coordinate of a point in continuous 3d space. **r**=**0** should map to *a* point on the grid, though not necessarily the **0** array coordinate (in the case of shifted/biased points).
+* *coordinate*: Real, positional, coordinate of a point in continuous 3d space. **r**=**0** should map to *a* point on the grid, though not necessarily the **0** array coordinate (in the case of shifted/biased points).
